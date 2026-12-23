@@ -16,8 +16,6 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Certificates and credentials
@@ -83,3 +81,4 @@ drizzle/sqlite_schema.ts
 drizzle/
 
 *.db
+config.bat
